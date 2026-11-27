@@ -1,0 +1,93 @@
+{
+  "wind_stations": {
+    "w1": {
+      "locations": [
+        "corner",
+        "center"
+      ]
+    },
+    "w2": {
+      "locations": [
+        "arch"
+      ]
+    }
+  },
+  "locations": {
+    "corner": {
+      "covers": {
+        "N": [
+          "t1"
+        ],
+        "E": [
+          "t1"
+        ]
+      }
+    },
+    "center": {
+      "covers": {
+        "N": [
+          "t2"
+        ],
+        "E": [
+          "t2"
+        ]
+      }
+    },
+    "arch": {
+      "covers": {
+        "W": [
+          "t3"
+        ],
+        "N": [
+          "t3"
+        ]
+      }
+    }
+  },
+  "awnings": {
+    "t1": {
+      "controller": "A",
+      "max_gust": 16,
+      "exits": [
+        "n",
+        "w"
+      ],
+      "control_units": 1
+    },
+    "t2": {
+      "controller": "A",
+      "max_gust": 18,
+      "exits": [
+        "n",
+        "e"
+      ],
+      "control_units": 1
+    },
+    "t3": {
+      "controller": "B",
+      "max_gust": 15,
+      "exits": [
+        "s"
+      ]
+    }
+  },
+  "wind_valid_s": 12,
+  "controllers": {
+    "A": {
+      "max_moves": 1
+    },
+    "B": {
+      "max_moves": 1
+    }
+  },
+  "wire_fields": {
+    "place": "站点 位置 代次",
+    "wind": "位置代次 风向 起秒 止秒 峰值",
+    "open_req": "展棚",
+    "occupy": "展棚 通道 人数范围",
+    "seen": "展棚 动作",
+    "state": "展棚 状态",
+    "link": "连接态",
+    "ask": "展棚"
+  }
+}
